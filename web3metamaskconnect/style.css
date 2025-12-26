@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #0a0a0a;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: #111111;
+  border: 1px solid #222222;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 400px;
+  width: 100%;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+#status {
+  color: #888888;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+#connectBtn {
+  width: 100%;
+  background: #ffffff;
+  color: #000000;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  margin-bottom: 28px;
+}
+
+#connectBtn:hover {
+  opacity: 0.85;
+}
+
+#connectBtn:active {
+  opacity: 0.7;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  color: #666666;
+  font-size: 0.9rem;
+}
+
+.info-value {
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-family: 'Consolas', monospace;
+  text-align: right;
+  word-break: break-all;
+  max-width: 200px;
+}

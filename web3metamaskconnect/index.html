@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>MetaMask</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2>MetaMask Connector</h2>
+
+    <p id="status">Checking...</p>
+    <button id="connectBtn">Connect Wallet</button>
+
+    <div class="info-row">
+      <span class="info-label">Address</span>
+      <span class="info-value" id="address">-</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Network</span>
+      <span class="info-value" id="network">-</span>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.10.0/dist/ethers.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
